@@ -1,0 +1,10 @@
+[
+  { "id": 1, "nome": "Bolo de cenoura", "tempoPreparo": 50, "tipo": "Doce", "favorita": true },
+  { "id": 2, "nome": "Lasanha à bolonhesa", "tempoPreparo": 90, "tipo": "Salgado", "favorita": false },
+  { "id": 3, "nome": "Brigadeiro", "tempoPreparo": 20, "tipo": "Doce", "favorita": true },
+  { "id": 4, "nome": "Suco verde", "tempoPreparo": 10, "tipo": "Bebida", "favorita": false },
+  { "id": 5, "nome": "Torta de frango", "tempoPreparo": 70, "tipo": "Salgado", "favorita": false },
+  { "id": 6, "nome": "Pão de queijo", "tempoPreparo": 40, "tipo": "Lanche", "favorita": true },
+  { "id": 7, "nome": "Limonada suíça", "tempoPreparo": 5, "tipo": "Bebida", "favorita": false },
+  { "id": 8, "nome": "Sanduíche natural", "tempoPreparo": 15, "tipo": "Lanche", "favorita": false }
+]

@@ -1,0 +1,177 @@
+/* Mobile-first: estilos base para celular, @media amplia a partir de 768px */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  color: #1f2328;
+  background: #f6f7f9;
+}
+
+img {
+  max-width: 100%;
+}
+
+.topo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.75rem 1rem;
+  background: #7a2e0e;
+  color: #fff;
+}
+
+.marca {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+.topo nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+}
+
+.topo a {
+  color: #fff;
+}
+
+.topo a.router-link-exact-active {
+  font-weight: 700;
+}
+
+.conteudo {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+h1 {
+  font-size: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #d8dbe0;
+  border-radius: 8px;
+  padding: 1rem;
+  height: 100%;
+}
+
+.card h2 {
+  font-size: 1.2rem;
+  margin: 0 0 0.5rem;
+  overflow-wrap: anywhere;
+}
+
+.card p {
+  margin: 0.25rem 0;
+}
+
+.card-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+a {
+  color: #7a2e0e;
+}
+
+button {
+  font: inherit;
+  padding: 0.5rem 0.9rem;
+  border: 0;
+  border-radius: 6px;
+  background: #7a2e0e;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #5c220a;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #e3a008;
+  outline-offset: 2px;
+}
+
+.filtro,
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-bottom: 1rem;
+}
+
+.campo-checkbox {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+input[type='text'],
+input[type='number'],
+select {
+  font: inherit;
+  width: 100%;
+  max-width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #8c939d;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.formulario {
+  max-width: 520px;
+}
+
+.erro {
+  color: #b42318;
+  font-weight: 600;
+  margin: 0.25rem 0;
+}
+
+.mural ul {
+  padding-left: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .lista {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .filtro {
+    max-width: 320px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .lista {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

@@ -20,7 +20,7 @@ const filtrados = computed(() =>
     .filter(a => a.nome.toLowerCase().includes(busca.value.toLowerCase()))
 )
 
-const total = computed(() => animais.length)
+const total = computed(() => animais.value.length)
 </script>
 
 <template>

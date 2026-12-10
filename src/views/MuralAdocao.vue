@@ -16,7 +16,7 @@ onMounted(async () => {
 const filtrados = computed(() =>
   animais.value
     .filter(a => a.disponivel)
-    .filter(a => especie.value === 'Todas' || (a.especie = especie.value))
+    .filter(a => especie.value === 'Todas' || a.especie === especie.value)
     .filter(a => a.nome.toLowerCase().includes(busca.value.toLowerCase()))
 )
 

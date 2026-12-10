@@ -8,7 +8,7 @@ const carregando = ref(true)
 
 onMounted(async () => {
   const resposta = await fetch('/animais.json')
-  const dados = resposta.json()
+  const dados = await resposta.json()
   animais.value = dados
   carregando.value = false
 })

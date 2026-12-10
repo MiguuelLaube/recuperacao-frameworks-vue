@@ -15,6 +15,7 @@ onMounted(async () => {
 
 const filtrados = computed(() =>
   animais.value
+    .filter(a => a.disponivel)
     .filter(a => especie.value === 'Todas' || (a.especie = especie.value))
     .filter(a => a.nome.toLowerCase().includes(busca.value.toLowerCase()))
 )
@@ -39,7 +40,7 @@ const total = computed(() => animais.length)
   <p v-else>Mostrando {{ filtrados.length }} de {{ total }} animais</p>
 
   <ul>
-    <li v-for="animal in filtrados" v-if="animal.disponivel" :key="animal.id">
+    <li v-for="animal in filtrados" :key="animal.id">
       {{ animal.nome }} ({{ animal.especie }})
     </li>
   </ul>

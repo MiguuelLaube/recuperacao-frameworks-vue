@@ -27,7 +27,7 @@ const total = computed(() => animais.value.length)
   <h1>Mural de Adoção</h1>
 
   <label for="busca">Buscar por nome</label>
-  <input id="busca" :value="busca" />
+  <input id="busca" v-model="busca" />
 
   <label for="especie">Espécie</label>
   <select id="especie" v-model="especie">

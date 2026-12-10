@@ -226,7 +226,7 @@ original.
 - **O que observei** (tela e console): a tela de `/parte3` ficou em branco (só o menu
   aparecia). No console:
   `[Vue warn]: Property "animal" was accessed during render but is not defined on instance.`
-  e `Uncaught TypeError: Cannot read properties of undefined (reading 'disponivel')`.
+  e `TypeError: Cannot read properties of undefined (reading 'disponivel')`.
 - **Causa:** `v-for` e `v-if` no mesmo elemento. No Vue 3 o `v-if` é avaliado antes do
   `v-for`, então a variável `animal` ainda não existe quando o `v-if` roda. O filtro de
   disponível deve ficar no `computed`.
@@ -249,7 +249,7 @@ const filtrados = computed(() =>
 - **Linha:** 11
 - **O que observei** (tela e console): depois da correção anterior a tela apareceu, mas
   mostrava "Mostrando 0 de animais" e nenhum animal. No console:
-  `Uncaught (in promise) TypeError: animais.value.filter is not a function`.
+  `TypeError: animais.value.filter is not a function`.
 - **Causa:** faltava `await` em `resposta.json()`. Sem ele, `dados` é uma Promise, e
   Promise não tem `.filter`.
 - **Correção:**

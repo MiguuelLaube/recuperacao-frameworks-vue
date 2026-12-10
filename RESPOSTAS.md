@@ -4,7 +4,7 @@
 - **RA:** 26180746
 - **Tema:** Receitas
 - **Repositório (GitHub):** https://github.com/MiguuelLaube/recuperacao-frameworks-vue
-- **Site (Vercel):** _a preencher após a publicação_
+- **Site (Vercel):** https://recuperacao-frameworks-vue.vercel.app
 
 ---
 

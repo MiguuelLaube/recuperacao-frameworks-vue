@@ -4,7 +4,7 @@
 - **RA:** 26180746
 - **Tema:** Receitas (último dígito do RA: 6)
 - **Repositório (GitHub):** https://github.com/MiguuelLaube/recuperacao-frameworks-vue
-- **Site (Vercel):** _a preencher após a publicação_
+- **Site (Vercel):** https://recuperacao-frameworks-vue.vercel.app
 
 Aplicação feita com **Vue 3**, **Vite**, **Vue Router** e **Pinia**. Cada receita tem
 `id`, `nome`, `tempoPreparo` (min), `tipo` e `favorita` (sim/não). A lista pode ser

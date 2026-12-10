@@ -308,4 +308,12 @@ Resultado: digitando "lu" aparece só "Luna (Gato)" — "Mostrando 1 de 4 animai
 - **Para quê:** gerar a estrutura do projeto e o código da Parte 2, testar as telas e as
   rotas no navegador, localizar e corrigir os problemas da Parte 3 (registrando as
   mensagens do console) e redigir uma primeira versão destas respostas.
-- **O que eu conferi ou mudei no que a IA gerou:** _a preencher por mim_
+- **O que eu conferi ou mudei no que a IA gerou:**
+  - Testei todas as telas no navegador: lista, filtro por tipo, botão de favorita,
+    cadastro (inclusive com o nome vazio), detalhe, página 404 e `/parte3`.
+  - Conferi as respostas das Partes 1 e 3 geradas pela IA, comparando cada trecho citado
+    com o código do repositório.
+  - Configurei o repositório no GitHub e deixei ele público.
+  - Fiz a publicação na Vercel, importando o repositório, e conferi o site publicado.
+  - Fiz as conexões entre as ferramentas (GitHub, Vercel e o Claude Code) e pesquisei
+    skills que pudessem ajudar no trabalho.
